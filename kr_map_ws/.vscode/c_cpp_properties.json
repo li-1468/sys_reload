@@ -1,0 +1,23 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${workspaceFolder}/.vscode/browse.vc.db",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/home/li/ros2_px4_ws/install/px4_ros_com/include/**",
+        "/home/li/ros2_px4_ws/install/px4_msgs/include/**",
+        "/opt/ros/jazzy/include/**",
+        "/home/li/kr_map_ws/src/kr_param_map/param_env/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ros2",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}
