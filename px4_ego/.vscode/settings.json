@@ -1,0 +1,15 @@
+{
+    "ROS2.distro": "jazzy",
+    "python.autoComplete.extraPaths": [
+        "/home/li/px4_ego/install/px4_ego_py/lib/python3.12/site-packages",
+        "/home/li/ros2_px4_ws/install/px4_ros_com/lib/python3.12/site-packages",
+        "/home/li/ros2_px4_ws/install/px4_msgs/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/li/px4_ego/install/px4_ego_py/lib/python3.12/site-packages",
+        "/home/li/ros2_px4_ws/install/px4_ros_com/lib/python3.12/site-packages",
+        "/home/li/ros2_px4_ws/install/px4_msgs/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ]
+}

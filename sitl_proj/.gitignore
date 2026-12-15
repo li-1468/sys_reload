@@ -1,0 +1,18 @@
+# VS Code
+.vscode/
+*.vc.db
+*.vc.db-shm
+*.vc.db-wal
+*.vc.db.lock
+
+# Backup files
+*~
+
+# Python cache
+__pycache__/
+*.pyc
+
+# ROS2 build outputs
+build/
+install/
+log/

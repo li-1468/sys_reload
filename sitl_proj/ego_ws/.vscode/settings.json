@@ -1,0 +1,22 @@
+{
+    "ROS2.distro": "jazzy",
+    "cmake.sourceDirectory": "/home/li/sitl_proj/ego_ws/src/ego-swarm-ros2/px4_ego_agent",
+    "python.autoComplete.extraPaths": [
+        "/home/li/sitl_proj/ego_ws/install/traj_utils/lib/python3.12/site-packages",
+        "/home/li/sitl_proj/ego_ws/install/multi_map_server/lib/python3.12/site-packages",
+        "/home/li/sitl_proj/ego_ws/install/quadrotor_msgs/lib/python3.12/site-packages",
+        "/home/li/sitl_proj/ego_ws/install/px4_msgs/lib/python3.12/site-packages",
+        "/home/li/ros2_px4_ws/install/px4_ros_com/lib/python3.12/site-packages",
+        "/home/li/ros2_px4_ws/install/px4_msgs/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ],
+    "python.analysis.extraPaths": [
+        "/home/li/sitl_proj/ego_ws/install/traj_utils/lib/python3.12/site-packages",
+        "/home/li/sitl_proj/ego_ws/install/multi_map_server/lib/python3.12/site-packages",
+        "/home/li/sitl_proj/ego_ws/install/quadrotor_msgs/lib/python3.12/site-packages",
+        "/home/li/sitl_proj/ego_ws/install/px4_msgs/lib/python3.12/site-packages",
+        "/home/li/ros2_px4_ws/install/px4_ros_com/lib/python3.12/site-packages",
+        "/home/li/ros2_px4_ws/install/px4_msgs/lib/python3.12/site-packages",
+        "/opt/ros/jazzy/lib/python3.12/site-packages"
+    ]
+}
